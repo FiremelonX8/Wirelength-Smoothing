@@ -176,9 +176,7 @@ Em termos de estabilidade aritmética sob precisão simples IEEE 754 (`float32`)
 
 **Figura 1 —** Comparação do erro relativo entre os modelos LSE e WA para diferentes contagens de pinos \(n\), destacando a região de estabilização por deslocamento.
 
-> Para exibir a figura diretamente no README, adicione uma versão PNG ao repositório e substitua o caminho abaixo pelo caminho real do arquivo:
->
-> `![Comparação do erro relativo entre LSE e WA](figures/exp_a_erro.png)`
+> ![Comparação do erro relativo entre LSE e WA](src/exp_a/Rplots.pdf)
 
 ## 4. Conclusão e Trabalhos Futuros
 
